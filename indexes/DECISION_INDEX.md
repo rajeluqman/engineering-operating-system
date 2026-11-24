@@ -1,0 +1,2 @@
+# Reusable decision index
+These are generalized engineering patterns, not proof that a particular project passed tests. Actual project ADRs and runtime evidence remain local. See [patterns](../knowledge/DECISION_PATTERNS.md). Add new patterns only with scope, counterexample, rationale, evidence/provenance (sanitized for public release) and revisit trigger. Do not copy private repo names, URLs, decisions or logs into this public repository.

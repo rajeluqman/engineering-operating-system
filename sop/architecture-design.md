@@ -1,0 +1,5 @@
+# Design and decisions SOP
+Inputs: approved or proposed requirement baseline; actual repo/environment state. State which is which.
+Compare viable alternatives, including doing nothing or simpler existing tooling. Evaluate correctness, performance, reliability, security, cost, operations, maintenance and reversibility against workload. Identify data flow, interfaces, state, ownership, failure/recovery, deployment and observability as relevant. Verify version-specific claims from authoritative docs or actual source; label inference and unknowns. Do not invent benchmarks.
+Create ADR with decision, rationale, rejected options, assumptions, evidence, falsification trigger and revisit condition. Define test plan and rollback before implementation. Challenge unnecessary components; separate personal prototype and trusted production release. Explain decision so owner can defend it.
+Output: [ADR](../templates/ADR.md), acceptance plan, dependency/impact summary. Exit: approved design/constraints and acceptance gates; unresolved blockers prevent material implementation.

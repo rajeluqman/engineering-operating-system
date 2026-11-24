@@ -1,0 +1,4 @@
+# Debugging and RCA SOP
+Symptom -> hypotheses -> evidence -> first divergence -> root cause -> contain -> repair -> recover -> validate -> prevent.
+Gather exact error, timeline, input, affected scope, last known good revision, environment, logs and observed vs expected behavior. Rank hypotheses by evidence, not confidence tone. Reproduce safely where possible; locate first broken invariant, not just downstream symptom. Distinguish suspected vs proven root cause. Contain before risky repair; preserve forensic evidence and backups. Repair minimal cause; recover affected data/state with replay/backfill or rollback where appropriate. Validate original invariant plus regression and downstream reconciliation. Record root cause only when evidence supports mechanism and repair; otherwise mark open. Add targeted prevention and owner.
+Output: brief incident report with evidence, impact, residual risk and next action. No destructive troubleshooting without authority.

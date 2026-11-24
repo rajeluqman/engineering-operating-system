@@ -1,0 +1,4 @@
+# Change management SOP
+Classify: missed approved requirement (defect); new requirement (change); incorrect assumption/spec (revision); implementation defect (fix); optional improvement (enhancement); unrelated addition (scope creep). Preserve stable IDs and prior versions; do not overwrite history.
+Compare request with original goal, approved baseline, ADRs, protected boundaries and tests. List impacted components, dependencies, cost/risk, migration/recovery, acceptance changes and alternatives. New requirements default PROPOSED; no silent approval. Material changes need owner approval before mutation. Non-material fixes within approved scope may proceed with regression tests. Queue optional work unless explicitly prioritized.
+Record change ID, prior/new text, reason, decision owner/status, impacted requirement IDs, tests, evidence and next action. Stop once accepted scope complete; do not reopen completed unrelated gates.

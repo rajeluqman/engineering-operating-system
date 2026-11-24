@@ -1,0 +1,26 @@
+# EOS v1 — Per-turn router
+Status: pilot; owner approval is authoritative for scope. Read the operating contract only for first substantial use or conflicts. Reuse current SOP excerpts within the same session.
+## Classify each turn
+Keep three independent fields: intent, owning project phase, risk. Determine whether latest turn is exploration, explanation, research, design, implementation, RCA, verification, change, release or resume. Re-evaluate earlier relevant statements; do not discard them when intent changes.
+| Level | Typical task | Action |
+|---|---|---|
+| L1 | Explanation, feasibility, simple research | Answer directly; no EOS retrieval required by installed instruction |
+| L2 | Bounded fix or technical choice | Relevant SOP only; expected behavior and targeted tests |
+| L3 | Architecture, multi-component pipeline, migration planning | Discovery, approved design, test-first, staged implementation, evidence |
+| L4 | Destructive/production action, sensitive data, costly or irreversible change | L3 + explicit authorization, recovery, security, independent evidence, release gate |
+Risk overrides complexity: a one-line destructive SQL change can be L4. A conceptual question during release stays L1 and preserves the release phase. Learning mode remains governed by its owning project.
+## Route by intent
+| Intent | Read |
+|---|---|
+| Discovery | [requirements-discovery](sop/requirements-discovery.md) |
+| Engineering decision / design | [architecture-design](sop/architecture-design.md) |
+| Implementation | [implementation](sop/implementation.md) |
+| Review / release | [verification-validation](sop/verification-validation.md) |
+| Incident / bug | [debugging-rca](sop/debugging-rca.md) |
+| New or changed requirement | [change-management](sop/change-management.md) |
+| Resume / lost context | [context-recovery](sop/context-recovery.md) |
+| Coaching | [prompting lab](training/PROMPTING_LAB.md) |
+Read one primary SOP plus any directly required dependency, normally 1–3. Add more only to close an identified gap; never prefetch all files. Use [project registry](indexes/PROJECT_REGISTRY.md) or the user's explicit repo to locate owning state. For substantial work, read its entrypoint, active spec/state and affected files; verify revision.
+## Escalation / de-escalation
+Exploration -> design: reconcile earlier user statements into proposed requirements and ask only material unresolved questions. Design -> implementation: require approved scope and acceptance tests, not merely a plausible design. Implementation -> new requirement: change impact before edits. Any -> resume: recover state before mutation. L1 follow-up: answer without mutating or resetting state.
+If canonical context unavailable, state GAP/NOT_RUN, make bounded assumptions only for reversible advice, and stop unauthorized mutation. No exact context-window estimate.
