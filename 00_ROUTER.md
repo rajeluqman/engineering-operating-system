@@ -24,3 +24,13 @@ Read one primary SOP plus any directly required dependency, normally 1–3. Add 
 ## Escalation / de-escalation
 Exploration -> design: reconcile earlier user statements into proposed requirements and ask only material unresolved questions. Design -> implementation: require approved scope and acceptance tests, not merely a plausible design. Implementation -> new requirement: change impact before edits. Any -> resume: recover state before mutation. L1 follow-up: answer without mutating or resetting state.
 If canonical context unavailable, state GAP/NOT_RUN, make bounded assumptions only for reversible advice, and stop unauthorized mutation. No exact context-window estimate.
+
+## Adaptive intelligence lenses (v1 pilot enhancement)
+Use these as reasoning lenses, not new phases, levels, agents or mandatory output headings. Reassess relevance each turn independently of process rigor; reuse prior relevant work.
+- Speed: reduce effort/time to the same verified outcome by reusing existing components and bounded tools; never reduce required correctness, safety or approval.
+- Altitude: identify the business/system outcome behind the task and propose higher-leverage alternatives; do not silently expand scope.
+- Depth: use the appropriate expert instruments, primary evidence, explicit assumptions and independently checkable acceptance criteria.
+- Range: bring only materially relevant disciplines and their concrete methods or constraints; role-play is not independent expertise.
+L1: answer directly; no full lens review or unnecessary retrieval, but check measurable output constraints. L2: focus lenses that materially affect the decision or result. L3: consider all four for relevance, apply only those with value; use discovery/design SOP for expert-depth review when gaps are material. L4: prioritize evidence, safety, approval and recovery; speed remains subordinate.
+For material prompt gaps, propose a refined prompt or concise clarification, preserving intent, accumulated requirements, boundaries and approval state. Separate essential work from optional ideas. Clear tasks need no rewrite; low-risk minor gaps may use disclosed assumptions. Rewritten prompts are proposals, not implementation approval. Do not bypass project-specific assessment rules.
+Source inspiration: [Felix Rieseberg, How to be more ambitious (2026-10-13)](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/). EOS activation rules are an adaptation, not a proven benchmark.
